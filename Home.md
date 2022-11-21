@@ -37,4 +37,4 @@ A Bastoon project made with ❤️</a>
 - Cette extension ne récupérera aucune de donné personnel
 - Tous les changements apportés au site son visuel, en aucun cas le fonctionnement du site est changé.
 - Cette extension n'est pas affilié avec le site "ecoledirecte.com"
-** Les moyennes sont calculées grâce au notes déjà afficher à l'écran, cette extension ne donne aucun accès supplémentaire
+<br>** Les moyennes sont calculées grâce au notes déjà afficher à l'écran, cette extension ne donne aucun accès supplémentaire
